@@ -1,6 +1,18 @@
 # **ProgettoMDP-RPG**
 
-## **Section 4 - AI instruments**
+### Technologies used
+- Java 25
+- Gradle
+- Kotlin
+- Git and GitHub for versioning control
+- IntelliJ IDEA for developing
+- JavaFX for the UI (through CSS)
+- ObjectInputStream and ObjectOutputStream for Java Objects Serialization
+- SQLite database
+- Hibernate ORM
+- JPA (Jakarta Persistence Annotations)
+
+### AI instruments
 In order to developing this project, i used the following AI instruments.
 
 ### GitHub Copilot
