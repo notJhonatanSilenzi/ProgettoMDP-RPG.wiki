@@ -1,6 +1,6 @@
 # **Progetto MDP-RPG Wiki**
 
-## ** Section 2 - Architecture**
+## **Section 2 - Architecture**
 - UI with JavaFX and CSS, from which the user can play the game
 - Controllers, called by the UI
 - Services, called by the controllers and that access to the repositories
