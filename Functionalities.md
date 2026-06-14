@@ -1,6 +1,6 @@
 # **ProgettoMDP-RPG Wiki**
 
-## ** Section 4 - Domain functionalities**
+## **Section 4 - Domain functionalities**
 
 ### Collectibles
 - Consumables (like potions) for single consume
