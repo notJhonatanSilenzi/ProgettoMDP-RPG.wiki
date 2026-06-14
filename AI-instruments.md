@@ -1,6 +1,6 @@
 # **ProgettoMDP-RPG**
 
-### Technologies used
+## Technologies used
 - Java 25
 - Gradle
 - Kotlin
@@ -12,7 +12,7 @@
 - Hibernate ORM
 - JPA (Jakarta Persistence Annotations)
 
-### AI instruments
+## AI instruments
 In order to developing this project, i used the following AI instruments.
 
 ### GitHub Copilot
