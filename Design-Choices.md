@@ -1,6 +1,6 @@
 # **Progetto MDP-RPG Wiki**
 
-## **Section 5 - Design Choices**
+## **Section 3 - Design Choices**
 
 ### MVC archtecture
 - The project follows a model-view-controller pattern in order to separate the domain, the UI and the controllers
